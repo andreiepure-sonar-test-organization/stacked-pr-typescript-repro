@@ -10,6 +10,7 @@ export const serializationScenarios: readonly SerializationScenario[] = [
 { name: "debounce-burst-03", input: 3 },
 { name: "debounce-burst-04", input: 4 },
 { name: "debounce-burst-05", input: 5 },
+{ name: "debounce-burst-06", input: 6 },
 ];
 
 export function evaluateSerializationScenarios(): readonly number[] {
