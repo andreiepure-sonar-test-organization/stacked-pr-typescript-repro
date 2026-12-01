@@ -58,6 +58,7 @@ export const serializationScenarios: readonly SerializationScenario[] = [
 { name: "sequenced-burst-21", input: 121 },
 { name: "sequenced-burst-22", input: 122 },
 { name: "sequenced-burst-23", input: 123 },
+{ name: "sequenced-burst-24", input: 124 },
 ];
 
 export function evaluateSerializationScenarios(): readonly number[] {
