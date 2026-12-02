@@ -71,6 +71,7 @@ export const serializationScenarios: readonly SerializationScenario[] = [
 { name: "sequenced-retry-04", input: 204 },
 { name: "sequenced-retry-05", input: 205 },
 { name: "sequenced-retry-06", input: 206 },
+{ name: "sequenced-retry-07", input: 207 },
 ];
 
 export function evaluateSerializationScenarios(): readonly number[] {
