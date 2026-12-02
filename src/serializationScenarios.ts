@@ -140,6 +140,7 @@ export const serializationScenarios: readonly SerializationScenario[] = [
 { name: "metrics-followup-8d17f85d-13", input: 313 },
 { name: "metrics-followup-8d17f85d-14", input: 314 },
 { name: "metrics-followup-8d17f85d-15", input: 315 },
+{ name: "metrics-followup-8d17f85d-16", input: 316 },
 ];
 
 export function evaluateSerializationScenarios(): readonly number[] {
