@@ -16,6 +16,7 @@ export const serializationScenarios: readonly SerializationScenario[] = [
   { name: "metrics-20261203T1038Z-b-13", input: 313 },
   { name: "metrics-20261203T1038Z-b-14", input: 314 },
   { name: "metrics-20261203T1038Z-b-15", input: 315 },
+  { name: "metrics-20261203T1038Z-b-16", input: 316 },
 ];
 
 export function evaluateSerializationScenarios(): readonly number[] {
