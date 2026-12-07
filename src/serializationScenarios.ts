@@ -38,6 +38,7 @@ export const serializationScenarios: readonly SerializationScenario[] = [
   { name: "legacy-off-20261203T163323Z-05", input: 335 },
   { name: "legacy-retest-20261207T101901Z-01", input: 1036 },
   { name: "legacy-retest-20261207T101901Z-02", input: 1037 },
+  { name: "legacy-retest-20261207T101901Z-03", input: 1038 },
 ];
 
 export function evaluateSerializationScenarios(): readonly number[] {
