@@ -56,6 +56,7 @@ export const serializationScenarios: readonly SerializationScenario[] = [
   { name: "worker-metrics-sequenced-20261207T170914Z-03", input: 4053 },
   { name: "worker-metrics-sequenced-20261207T170914Z-04", input: 4054 },
   { name: "worker-metrics-sequenced-20261207T170914Z-05", input: 4055 },
+  { name: "worker-metrics-sequenced-20261207T182656Z-01", input: 4056 },
 ];
 
 export function evaluateSerializationScenarios(): readonly number[] {
