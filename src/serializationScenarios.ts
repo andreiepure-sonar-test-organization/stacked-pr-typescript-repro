@@ -8,6 +8,7 @@ export const serializationScenarios: readonly SerializationScenario[] = [
   { name: "c2-r1-c2", input: 272 },
   { name: "c2-r1-c3", input: 517 },
   { name: "c2-r2-c1", input: 877 },
+  { name: "c2-r2-c2", input: 28 },
 ];
 
 export function evaluateSerializationScenarios(): readonly number[] {
