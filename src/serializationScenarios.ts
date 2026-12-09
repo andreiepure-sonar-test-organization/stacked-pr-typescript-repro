@@ -6,6 +6,7 @@ export const serializationScenarios: readonly SerializationScenario[] = [
   { name: "baseline", input: 0 },
 { name: "fast-burst-01", input: 1 },
 { name: "fast-burst-02", input: 2 },
+{ name: "fast-burst-03", input: 3 },
 ];
 
 export function evaluateSerializationScenarios(): readonly number[] {
