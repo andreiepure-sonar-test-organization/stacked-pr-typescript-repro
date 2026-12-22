@@ -7,6 +7,7 @@ export const serializationScenarios: readonly SerializationScenario[] = [
   { name: "pr1277-run3-round1", input: 31 },
   { name: "pr1277-run3-round2", input: 32 },
   { name: "pr1277-run3-round3", input: 33 },
+  { name: "pr1277-run3-round4", input: 34 },
 ];
 
 export function evaluateSerializationScenarios(): readonly number[] {
